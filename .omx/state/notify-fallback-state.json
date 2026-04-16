@@ -1,0 +1,68 @@
+{
+  "pid": 3012,
+  "parent_pid": 21538,
+  "started_at": "2026-04-05T12:20:59.291Z",
+  "cwd": "/Users/jungsuhan/workspace/bnb-hackathon",
+  "notify_script": "/Users/jungsuhan/.nvm/versions/node/v22.12.0/lib/node_modules/oh-my-codex/dist/scripts/notify-hook.js",
+  "authority_only": true,
+  "poll_ms": 75,
+  "pid_file": null,
+  "max_lifetime_ms": 0,
+  "tracked_files": 0,
+  "seen_turns": 0,
+  "dispatch_drain": {
+    "enabled": true,
+    "max_per_tick": 5,
+    "run_count": 1,
+    "leader_only": true,
+    "last_tick_at": "2026-04-05T12:20:59.533Z",
+    "last_result": {
+      "processed": 0,
+      "skipped": 0,
+      "failed": 0
+    },
+    "last_error": null
+  },
+  "leader_nudge": {
+    "enabled": true,
+    "leader_only": true,
+    "stale_threshold_ms": null,
+    "precomputed_leader_stale": null,
+    "last_tick_at": null,
+    "last_error": null,
+    "run_count": 0
+  },
+  "ralph_continue_steer": {
+    "enabled": true,
+    "cadence_ms": 60000,
+    "message": "Ralph loop active continue",
+    "active": false,
+    "last_state_check_at": "2026-04-05T11:54:55.579Z",
+    "last_sent_at": "",
+    "cooldown_anchor_at": "",
+    "last_reason": "blocked_by_current_session",
+    "last_error": null,
+    "state_path": "",
+    "pane_id": "",
+    "pane_current_command": "",
+    "current_phase": "",
+    "shared_timestamp_path": "/Users/jungsuhan/workspace/bnb-hackathon/.omx/state/ralph-last-steer-at",
+    "shared_last_sent_at": "",
+    "singleton_lock_path": "/Users/jungsuhan/workspace/bnb-hackathon/.omx/state/ralph-continue-steer.lock"
+  },
+  "fallback_auto_nudge": {
+    "enabled": true,
+    "stall_ms": 5000,
+    "last_tick_at": "2026-04-05T12:20:54.276Z",
+    "last_turn_at": "2026-04-05T12:12:25.974Z",
+    "last_turn_count": 1,
+    "last_message": "DEMO_SCRIPT_OK",
+    "last_reason": "eligible_but_not_sent",
+    "last_error": null,
+    "last_nudged_signature": "hud:40|2026-04-05T07:52:48.123Z|done final polish applied fixed the invalid top padding token trimmed a few remaining seconda",
+    "last_nudged_at": "2026-04-05T07:52:53.200Z"
+  },
+  "stop_reason": "signal",
+  "stop_signal": "SIGTERM",
+  "stopping": true
+}

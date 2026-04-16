@@ -1,0 +1,29 @@
+# Context Snapshot — bnb-hackathon-demo-video
+
+- Timestamp (UTC): 20260405T115935Z
+- Task statement: For `/Users/jungsuhan/workspace/bnb-hackathon`, generate a roughly 5-minute demo script and, as far as possible with free/local tooling, run the app, record the execution screen, and make a video.
+- Desired outcome: A concrete demo script artifact plus a recorded demo video (preferably MP4) showing the app running locally.
+- Known facts/evidence:
+  - Repo is a Next.js 16 / React 19 hackathon app called "BNB Intent Grid".
+  - Supported user-facing actions in README: PancakeSwap swaps, Venus supply/lending flows, opBNB bridge deposits.
+  - Local repo has `.next/`, `node_modules/`, and a Next app structure under `src/app`, so it is already installed/built locally.
+  - AGENTS.md warns that this is a newer Next.js version; if code changes become necessary, relevant docs under `node_modules/next/dist/docs/` must be consulted first.
+  - The user explicitly wants local Codex CLI usage and not Anthropic API usage.
+- Constraints:
+  - Use free/local tooling where possible.
+  - Need to attempt an actual running-screen recording and video output, not just static analysis.
+  - Avoid unnecessary code changes unless required to run or capture the demo.
+- Unknowns/open questions:
+  - Whether the app runs cleanly in this environment and on which port.
+  - Whether screen/video capture dependencies (`ffmpeg`, browser recording path, Playwright/headful environment) are available.
+  - Whether wallet-dependent flows can be demonstrated without a real wallet; likely only UI/planning flows can be shown.
+- Likely codebase touchpoints:
+  - `src/app/page.tsx`
+  - `src/app/history/page.tsx`
+  - `src/components/intent/*`
+  - `src/components/plan/*`
+  - `src/components/execution/*`
+  - `src/hooks/useIntentFlow.ts`
+  - `src/hooks/useExecution.ts`
+  - `src/parser/*`
+  - `src/planner/*`

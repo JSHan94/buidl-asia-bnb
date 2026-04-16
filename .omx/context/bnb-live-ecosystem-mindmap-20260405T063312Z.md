@@ -1,0 +1,28 @@
+# Context Snapshot — bnb-live-ecosystem-mindmap
+
+- Timestamp (UTC): 2026-04-05T06:33:12Z
+- Task statement: Refine the BNB Intent Grid landing UI to show mostly live services, reduce unnecessary copy, and bring back a more visual top-level mindmap showing ecosystem interactions such as swapping on PancakeSwap and depositing into lending.
+- Desired outcome: A more focused, visually intuitive BNB ecosystem UI with minimal text, a mindmap-like top section, and live-service-first presentation.
+- Stated solution: Use a top visual interaction map and emphasize live services only.
+- Probable intent hypothesis: The current UI feels text-heavy and over-explains instead of helping viewers quickly understand live ecosystem interactions during a demo.
+- Known facts/evidence:
+  - Current landing page uses a premium hero + structured ecosystem board.
+  - Current ecosystem nodes include both live and showcase services.
+  - Current files include `src/components/network/catalog.ts`, `src/components/network/EcosystemMap.tsx`, `src/components/network/ChainDetailPanel.tsx`, `src/components/layout/HeroPanel.tsx`, and `src/app/page.tsx`.
+- Constraints:
+  - User explicitly wants fewer words on screen.
+  - User wants a mindmap-like visual at the top.
+  - Focus on live services first.
+- Unknowns/open questions:
+  - Whether non-live services should be removed entirely or demoted to a secondary area.
+  - Which exact live services should remain in the primary visual.
+  - How much explanatory text is still acceptable in the detail panel / hero.
+- Decision-boundary unknowns:
+  - May OMX remove showcase-only nodes from the main board entirely?
+  - May OMX reduce hero copy drastically without preserving current messaging density?
+- Likely codebase touchpoints:
+  - `src/components/network/catalog.ts`
+  - `src/components/network/EcosystemMap.tsx`
+  - `src/components/network/ChainDetailPanel.tsx`
+  - `src/components/layout/HeroPanel.tsx`
+  - `src/app/page.tsx`

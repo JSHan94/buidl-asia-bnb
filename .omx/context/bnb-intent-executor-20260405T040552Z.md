@@ -1,0 +1,22 @@
+# Context Snapshot — bnb-intent-executor
+
+- Timestamp (UTC): 2026-04-05T04:05:52Z
+- Task statement: Build a BNB ecosystem intent UI in `/Users/jungsuhan/workspace/bnb-hackathon` with design/flow similar to `/Users/jungsuhan/workspace/initia-hackathon`, but adapted to analyze BNB intents and directly execute across multiple BNB dApps.
+- Desired outcome: Working Next.js app that parses natural-language intents, proposes execution plans, connects a wallet, and directly performs selected BNB ecosystem actions with repeated verification.
+- Known facts / evidence:
+  - Target repo is essentially empty except `.omx/` state files.
+  - Reference repo `initia-hackathon` is a Next 16 / React 19 app with neo-brutalist UI and flow: input -> parsing -> parsed confirmation -> planning -> execution -> result.
+  - Relevant reference files include `src/app/page.tsx`, `src/hooks/useIntentFlow.ts`, `src/parser/*`, `src/planner/*`, `src/hooks/useRealExecution.ts`, and `src/components/*`.
+  - Next.js App Router docs were reviewed from `node_modules/next/dist/docs/01-app/index.md` and `.../01-getting-started/03-layouts-and-pages.md` in the reference repo.
+- Constraints:
+  - Keep design and rough flow similar to the Initia app.
+  - Favor minimal dependencies; only add what is necessary to safely encode/send BNB transactions.
+  - Need strong verification with repeated QA cycles.
+  - Must avoid blocking on unavailable `omx explore`; direct inspection fallback is in use.
+- Unknowns / open questions:
+  - Best minimal dependency/wallet strategy for safe BNB EVM execution.
+  - Exact protocol scope for supported dApps/actions (swap, lend, bridge/stake).
+  - Which testnet/mainnet actions are most reliable for live demos.
+- Likely codebase touchpoints:
+  - Entire new app scaffold in `src/app`, `src/components`, `src/hooks`, `src/lib`, `src/config`, `src/services`, `src/types`.
+  - `package.json`, `tsconfig.json`, Next/Tailwind config, public assets, README.

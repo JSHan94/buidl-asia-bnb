@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "current_phase": "execution",
+  "task_description": "Continue final route-first UI polish: improve mobile hierarchy, reduce secondary noise, and keep the route map as the primary hero.",
+  "continuation": true,
+  "focus": [
+    "mobile hierarchy",
+    "spacing polish",
+    "secondary noise reduction"
+  ],
+  "qa_status": {
+    "lint": "pending",
+    "typecheck": "pending",
+    "build": "pending"
+  },
+  "iteration": 6,
+  "last_turn_at": "2026-04-05T08:30:17.865Z"
+}

@@ -1,0 +1,27 @@
+{
+  "active": false,
+  "mode": "deep-interview",
+  "current_phase": "completing",
+  "started_at": "2026-04-05T06:33:37.635Z",
+  "updated_at": "2026-04-05T07:10:54.031Z",
+  "completed_at": "2026-04-05T07:10:54.031Z",
+  "session_id": "",
+  "thread_id": "019d5bcf-02da-72f0-858f-2dce30257bfd",
+  "turn_id": "019d5c75-5212-7013-9bc0-7a9500d9102b",
+  "input_lock": {
+    "active": true,
+    "scope": "deep-interview-auto-approval",
+    "acquired_at": "2026-04-05T06:33:37.635Z",
+    "blocked_inputs": [
+      "yes",
+      "y",
+      "proceed",
+      "continue",
+      "ok",
+      "sure",
+      "go ahead",
+      "next i should"
+    ],
+    "message": "Deep interview is active; auto-approval shortcuts are blocked until the interview finishes."
+  }
+}
